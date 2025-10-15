@@ -3,7 +3,7 @@
 #### 🚀 Démarrer
 - [Accueil](Home)
 - [Installation](Installation)
-- [Démarrage rapide](Démarrage-rapide)
+- [Démarrage rapide](Demarrage-rapide)
 
 #### 📖 Utilisation
 - [Guide utilisateur](Guide-utilisateur)
