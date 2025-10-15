@@ -3,14 +3,14 @@
 #### 🚀 Démarrer
 - [Accueil](Home)
 - [Installation](Installation)
-- [Démarrage rapide](Demarrage-rapide)
+- [Démarrage rapide](Demarrage_rapide)
 
 #### 📖 Utilisation
-- [Guide utilisateur](Guide-utilisateur)
-- [Configuration avancée](Configuration-avancée)
+- [Guide utilisateur](Guide_utilisateur)
+- [Configuration avancée](Configuration_avancée)
 
 #### 👨‍💻 Développement
-- [Documentation technique](Documentation-technique)
+- [Documentation technique](Documentation_technique)
 
 #### ❓ Support
 - [FAQ](FAQ)
