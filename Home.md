@@ -17,7 +17,7 @@
 
 ### Version 3.1.0 - Octobre 2025
 
-### Mise à jour critique
+### 🔧 Version 3.1.0 - Mise à jour critique
 
 **Important :** si vous hébergez des visites sur des serveurs Linux, veuillez lire :
 - 🇫🇷 [Annonce v3.1.0](doc/DISCUSSION_V3.1.0.md) • [FAQ](doc/FAQ_V3.1.0.md) • [Guide de migration](doc/MIGRATION_GUIDE_V3.1.0.md)
