@@ -66,6 +66,8 @@ PanoVisu est composé de deux éléments complémentaires :
 | 🚀 **Moderne** | HTML5, WebGL, Three.js |
 | 🔧 **Extensible** | Personnalisable à volonté |
 
+pour voir des visites créées avec l'editeurPanoVisu : [lemondea360.fr/visites](https://lemondea360.fr/visites)
+
 ## 📚 Ressources
 
 - **Site web** : [lemondea360.fr/panovisu](https://lemondea360.fr/panovisu)
