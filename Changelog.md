@@ -185,197 +185,63 @@ et ce projet adhère au [Semantic Versioning](https://semver.org/lang/fr/).
 - Amélioration de la stabilité générale
 - Correction des fuites mémoire
 
-### ⚠️ Breaking Changes
-
-- **Incompatibilité** avec les projets créés dans la version 2.x
-- **Migration nécessaire** (outil fourni : `scripts/migrate-v2-to-v3.sh`)
-- **Nouvelle structure** de fichiers XML
-
 ---
 
-## [2.5.1] - 2024-03-15
+## [1.3.0] - 2015-09-14
 
 ### 🔧 Améliorations
-
-- Amélioration de la compatibilité avec les navigateurs modernes
-- Optimisation du chargement des panoramiques
-
-### 🐛 Corrections
-
-- Correction d'un bug d'affichage sur Safari
-- Résolution de problèmes de CORS
-- Fix de l'export sur Windows
+- **Éditeur HTML** : Correction de dysfonctionnements dans l'éditeur de texte riche.
+- **Éditeur de plan** : Résolution de bogues lors du positionnement et de l'édition des plans interactifs.
 
 ---
 
-## [2.5.0] - 2023-12-10
-
-### 🎉 Nouveautés
-
-- Support des panoramiques cubiques (cubemap)
-- Amélioration de la cartographie OpenStreetMap
-- Ajout de nouveaux thèmes visuels
+## [1.2.8] - 2015-05-18
 
 ### 🔧 Améliorations
-
-- Performance du rendu WebGL
-- Gestion des limites de rotation
-- Interface de configuration des hotspots
-
-### 🐛 Corrections
-
-- Correction de l'export FTP
-- Résolution de bugs mineurs
+- **Multirésolution** : Optimisation importante et corrections sur le découpage des faces de cube en multirésolution.
+- **Stabilité** : Corrections de plusieurs bogues mineurs signalés lors de l'utilisation.
 
 ---
 
-## [2.4.0] - 2023-09-05
+## [1.2.6] - 2015-04-29
 
 ### 🎉 Nouveautés
-
-- Intégration Google Maps et Bing Maps
-- Plan interactif avec markers cliquables
-- Rotation automatique configurable
+- **Internationalisation** : Ajout du support complet pour la langue portugaise.
+- **Compatibilité macOS** : Intégration de correctifs spécifiques pour assurer le bon fonctionnement sur Mac OS X.
 
 ### 🔧 Améliorations
-
-- Amélioration de l'éditeur de texte
-- Optimisation de la taille des exports
-- Support de fichiers de grande taille
-
-### 🐛 Corrections
-
-- Fix de l'encodage des caractères spéciaux
-- Résolution de problèmes de performances
+- **Multirésolution** : Intégration de la découpe des faces de cube dans la bibliothèque `panovisu.js`.
 
 ---
 
-## [2.3.0] - 2023-06-20
+## [1.2.4] - 2015-03-09
 
 ### 🎉 Nouveautés
-
-- Support des hotspots vidéo
-- Amélioration du diaporama automatique
-- Export vers GitHub Pages
+- **Réseau** : Ajout d'un test automatique de la connexion Internet au démarrage.
 
 ### 🔧 Améliorations
-
-- Interface utilisateur modernisée
-- Meilleure gestion des erreurs
-- Documentation enrichie
+- **Corrections** : Résolution de divers bogues d'affichage et de réactivité.
 
 ---
 
-## [2.2.0] - 2023-03-12
+## [1.2.0] - 2014-12-05
 
 ### 🎉 Nouveautés
-
-- Hotspots de navigation améliorés
-- Support des galeries d'images
-- Personnalisation avancée de l'interface
-
-### 🐛 Corrections
-
-- Correction de bugs d'affichage
-- Amélioration de la stabilité
+- **Hotspots HTML** : Intégration d'un éditeur HTML complet dans l'application pour enrichir le contenu des points d'intérêt.
+- **Cartographie interactive** : Prise en charge des cartes OpenStreetMap, Google Maps et Bing Maps avec géolocalisation directe des panoramiques.
+- **Navigateur panoramique** : Ajout d'un panneau latéral interactif sous forme de liste de scènes triable.
+- **Barres de navigation** : Implémentation des premières barres de navigation personnalisables.
+- **Ergonomie** : Ajout d'écrans de chargement dynamiques, d'écrans d'aide et d'info configurables.
 
 ---
 
-## [2.1.0] - 2022-12-08
+## [Dépot Initial] - 2014-05-19
 
-### 🎉 Nouveautés
-
-- Barre de navigation personnalisable
-- Support de l'audio de fond
-- Écran de démarrage (splash screen)
-
-### 🔧 Améliorations
-
-- Performance de chargement
-- Compatibilité mobile
-
----
-
-## [2.0.0] - 2022-09-15
-
-### 🎉 Nouveautés majeures
-
-- Réécriture complète du visualiseur
-- Passage à Three.js pour le rendu WebGL
-- Support des panoramiques haute résolution (8K+)
-- Interface utilisateur responsive
-
-### 🔧 Améliorations
-
-- Amélioration des performances
-- Meilleure compatibilité navigateurs
-- Documentation complète
-
-### ⚠️ Breaking Changes
-
-- Nouvelle structure de fichiers
-- Incompatibilité avec les projets 1.x
-
----
-
-## [1.5.0] - 2022-05-10
-
-### 🎉 Nouveautés
-
-- Support de la cartographie
-- Hotspots HTML personnalisables
-- Export FTP intégré
-
----
-
-## [1.4.0] - 2022-02-20
-
-### 🎉 Nouveautés
-
-- Amélioration de l'éditeur
-- Support de nouveaux formats d'images
-- Prévisualisation en temps réel
-
----
-
-## [1.3.0] - 2021-11-15
-
-### 🎉 Nouveautés
-
-- Hotspots de navigation
-- Configuration de l'interface
-- Export HTML5
-
----
-
-## [1.2.0] - 2021-08-10
-
-### 🎉 Nouveautés
-
-- Support des panoramiques equirectangulaires
-- Éditeur de projets
-- Visualiseur HTML5/WebGL
-
----
-
-## [1.1.0] - 2021-05-05
-
-### 🎉 Nouveautés
-
-- Interface graphique JavaFX
-- Import de panoramiques
-- Export HTML
-
----
-
-## [1.0.0] - 2021-02-01
-
-### 🎉 Première version publique
-
-- Visualiseur de panoramiques 360°
-- Support equirectangulaire
-- Navigation basique
-- Export HTML
+### 🎉 Lancement du projet PanoVisu
+- **Premier commit officiel** sur le dépôt Git.
+- **Création du visualiseur de panoramiques 360°** et de l'éditeur de visites virtuelles (sous Java 8 / JavaFX 8).
+- Support initial des projections équirectangulaires sphériques.
+- Génération et exportation autonome des visites virtuelles au format HTML5.
 
 ---
 
